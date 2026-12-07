@@ -5,3 +5,4 @@ cp tmux.conf        ~/.tmux.conf
 cp vimrc            ~/.vimrc
 cp zshrc            ~/.zshrc
 cp zlogin           ~/.zlogin
+cp Rprofile         ~/.Rprofile
